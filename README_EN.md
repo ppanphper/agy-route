@@ -293,9 +293,23 @@ A: Moving the portable folder on the same machine is seamless — startup self-h
 
 ---
 
+## 🤝 Contributors
+
+Thanks to everyone who has contributed code, security audits, testing, and ideas to `agy-route`:
+
+<a href="https://github.com/weidu12123/agy-route/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=weidu12123/agy-route" alt="Contributors" />
+</a>
+
+| Contributor | Key Contributions |
+| :--- | :--- |
+| [@weidu12123](https://github.com/weidu12123) | Project creator & core architecture (isolated proxy bridge, split router, 2ACP aggregator, MCP server, desktop UI) |
+| [@AnneHtowardshaway](https://github.com/AnneHtowardshaway) | Native macOS arm64 & x86_64 support ([#1](https://github.com/weidu12123/agy-route/pull/1)), source-level anti-correlation audit ([#2](https://github.com/weidu12123/agy-route/issues/2)), Google TLS preflight / privacy masking / Gemini Web Bridge / Cockpit Tools import ([#3](https://github.com/weidu12123/agy-route/pull/3)) |
+
+---
+
 ## 🙏 Acknowledgements & License
 
-- Special thanks to [@AnneHtowardshaway](https://github.com/AnneHtowardshaway) for contributing native macOS support (PR #1), the source-level anti-correlation audit (Issue #2), and Google TLS preflight / one-click privacy masking / Gemini Web Bridge / Cockpit Tools import (PR #3).
 - Embedded pure-browser IDE enhancement modules (`assets/native_ui/`) are adapted from [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) under the MIT License (see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) and [assets/native_ui/LICENSE](./assets/native_ui/LICENSE)).
 - Isolated browser workflows are powered by [Camoufox](https://github.com/daijro/camoufox); desktop UI is built with [GPUI](https://www.gpui.rs/).
 - Community & Discussions: [LINUX DO](https://linux.do) — thanks to the community for early testing and feedback.

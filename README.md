@@ -296,9 +296,23 @@ A：直接移动便携版程序目录后双击运行 `agy-route.exe`，启动自
 
 ---
 
+## 🤝 贡献者
+
+感谢每一位通过代码、安全审计、测试与建议帮助改进 `agy-route` 的社区贡献者：
+
+<a href="https://github.com/weidu12123/agy-route/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=weidu12123/agy-route" alt="Contributors" />
+</a>
+
+| 贡献者 | 主要贡献 |
+| :--- | :--- |
+| [@weidu12123](https://github.com/weidu12123) | 项目发起与核心架构（独立路由桥、分流引擎、2ACP 聚合、MCP Server、桌面端 UI） |
+| [@AnneHtowardshaway](https://github.com/AnneHtowardshaway) | macOS 原生双架构适配（[#1](https://github.com/weidu12123/agy-route/pull/1)）、全仓防关联源码审计（[#2](https://github.com/weidu12123/agy-route/issues/2)）、Google TLS 预检 / 账号隐私脱敏 / Gemini Web Bridge / Cockpit Tools 导入（[#3](https://github.com/weidu12123/agy-route/pull/3)） |
+
+---
+
 ## 🙏 致谢与许可
 
-- 特别感谢社区贡献者 [@AnneHtowardshaway](https://github.com/AnneHtowardshaway) 贡献 macOS 原生双架构适配（PR #1）、全仓防关联安全审计建议（Issue #2）、以及 Google TLS 预检 / 一键隐私脱敏 / Gemini Web Bridge / Cockpit Tools 导入（PR #3）。
 - 内置纯浏览器前端增强模块（`assets/native_ui/`）基于 [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)（MIT License）裁剪适配，完整第三方版权声明见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) 与 [assets/native_ui/LICENSE](./assets/native_ui/LICENSE)。
 - 隔离指纹浏览器基于开源项目 [Camoufox](https://github.com/daijro/camoufox)；桌面端界面基于 [GPUI](https://www.gpui.rs/) 生态构建。
 - 社区交流与支持：[LINUX DO](https://linux.do) — 感谢社区佬友的真实反馈与建议。
@@ -307,5 +321,5 @@ A：直接移动便携版程序目录后双击运行 `agy-route.exe`，启动自
 
 本项目基于 [**MIT License**](./LICENSE) 开源。
 
-##友链
-http://linux.do
+## 🔗 友链
+https://linux.do
